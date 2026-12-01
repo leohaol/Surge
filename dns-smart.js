@@ -19,11 +19,6 @@ dns-smart = type=dns,script-path=dns-smart.js,engine=jsc,timeout=5
 [Host]
 *.lan = server:system
 *.local = server:system
-[Script]
-dns-smart = type=dns,script-path=dns-smart.js,engine=jsc,timeout=5
-
-[Host]
-
 * = script:dns-smart
  *******************************/
 
