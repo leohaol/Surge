@@ -10,6 +10,15 @@
  *
  * 其他域名：
  *   Surge 默认 DNS
+ 
+ 配置方式：
+ 
+ [Script]
+ dns-smart = type=dns,script-path=dns-smart.js,engine=jsc,timeout=5
+
+[Host]
+
+* = script:dns-smart
  *******************************/
 
 // 统一域名格式
