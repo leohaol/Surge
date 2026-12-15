@@ -109,3 +109,5 @@ DOMAIN-KEYWORD,follow
 DOMAIN-SUFFIX,posthog.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,fbcdn.net
+
+DOMAIN-SUFFIX,workingcopy.app,extended-matching // Added for: workingcopy.app:443
