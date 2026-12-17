@@ -83,3 +83,4 @@ DOMAIN,shortsgp.im.qcloud.com//腾讯
 DOMAIN-WILDCARD,*.jddebug.com.
 DOMAIN,rtlog.amemv.com
 DOMAIN,doh.pub
+DOMAIN-SUFFIX,ocsp2.apple.com // Added for: ocsp2.apple.com:443
