@@ -84,3 +84,5 @@ DOMAIN-WILDCARD,*.jddebug.com.
 DOMAIN,rtlog.amemv.com
 DOMAIN,doh.pub
 DOMAIN-SUFFIX,ocsp2.apple.com // Added for: ocsp2.apple.com:443
+DOMAIN,iphone-ld.apple.com // Added for: iphone-ld.apple.com:443
+DOMAIN,gdmf.apple.com // Added for: gdmf.apple.com:443
