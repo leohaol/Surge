@@ -111,3 +111,4 @@ DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,fbcdn.net
 
 DOMAIN-SUFFIX,workingcopy.app,extended-matching // Added for: workingcopy.app:443
+DOMAIN-SUFFIX,meta.com // Added for: auth.meta.com:443
